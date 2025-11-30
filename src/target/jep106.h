@@ -74,6 +74,7 @@
  * so in the unlikely event we need to support chips by them, here be dragons.
  */
 #define JEP106_MANUFACTURER_RV_GIGADEVICE 0x61eU
+#define JEP106_MANUFACTURER_ERRATA_RV_GIGADEVICE 0xa36U /* 0xa36 is Nucleus, but GigaDevice using it too*/
 
 /*
  * This code is not listed in the JEP106 standard, but is used by some stm32f1 clones
